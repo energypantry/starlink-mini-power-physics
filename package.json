@@ -1,0 +1,11 @@
+{
+  "name": "starlink-mini-power-physics",
+  "version": "1.0.0",
+  "description": "MIT-licensed TypeScript constant-power quadratic Ohm's Law voltage-drop solver, 2026 firmware runtime model, and Cat6 23 AWG PoE drop engine powering minipower.agenticwork.dev.",
+  "type": "module",
+  "license": "MIT",
+  "homepage": "https://minipower.agenticwork.dev/",
+  "scripts": {
+    "test": "node tests/verify-physics.mjs"
+  }
+}
