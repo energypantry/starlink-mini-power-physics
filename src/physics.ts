@@ -430,7 +430,7 @@ export const POE_CONSTANTS = {
 
 export const PHYSICS_CONSTANTS = {
   modelName: 'Starlink Mini Constant-Power Quadratic Ohm Solver & Runtime Engine',
-  license: 'MIT',
+  license: 'LicenseRef-MITNC-1.0',
   voltageThresholds: VOLTAGE_THRESHOLDS,
   copperStandards: COPPER_STANDARDS,
   copperOhmPer1000Ft: COPPER_OHM_PER_1000FT,
