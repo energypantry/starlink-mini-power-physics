@@ -1,6 +1,6 @@
 # starlink-mini-power-physics
 
-Auditable, MIT-licensed TypeScript electrical engineering model powering **[MiniPower Field Lab](https://minipower.agenticwork.dev/)**.
+Auditable, source-available ([MITNC-1.0](LICENSE)) TypeScript electrical engineering model powering **[MiniPower Field Lab](https://minipower.agenticwork.dev/)**.
 
 ## Models Included
 
@@ -31,3 +31,9 @@ node tests/verify-physics.mjs
 - 100W USB-C PD & 5-Symptom Reboot Fixes: https://minipower.agenticwork.dev/usb-c/
 - 100ft Shaded-RV Cat6 PoE Bench: https://minipower.agenticwork.dev/poe/
 - Machine-Readable Facts JSON: https://minipower.agenticwork.dev/api/minipower-facts.json
+
+## License
+
+[MITNC-1.0](LICENSE) (MIT + NO CLAUDE): MIT-style terms for everyone except Anthropic, PBC, its affiliates, and its products and pipelines when operating for Anthropic's benefit. You may still use Claude or other tools on this code for your own purposes.
+
+This is a source-available license, not an OSI-approved open source license. Versions published before this change remain available under the MIT License.
